@@ -28,7 +28,7 @@ export default function HomePage() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-5 mt-6">
           <Link
-            href="/register"
+            href="/daftar"
             className="p-6 rounded-3xl bg-lime-400 hover:bg-lime-300 text-slate-950 transition-all flex flex-col justify-between group shadow-sm"
           >
             <div>
