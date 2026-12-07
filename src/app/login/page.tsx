@@ -108,7 +108,7 @@ export default function LoginPage() {
         <div className="bg-slate-950 px-6 py-6 text-white">
           <div className="flex items-center justify-between">
             <span className="text-[11px] font-extrabold uppercase tracking-widest text-lime-400">
-              VELOCITY INLINE PLAYERS
+              TREX SKATE SCHOOL
             </span>
             <Link href="/" className="text-xs text-slate-400 hover:text-white transition-colors">
               ← Beranda
