@@ -1,5 +1,6 @@
 "use client";
 
+import BrandLogo from "@/components/BrandLogo";
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import Link from "next/link";
@@ -102,7 +103,7 @@ export default function MonthlyReportDetailPage() {
 
         {loading ? (
           <div className="max-w-3xl mx-auto p-10 bg-white rounded-2xl border border-slate-200 text-center text-sm text-slate-500">
-            Menyiapkan lembar rapor resmi TREX Skate School...
+            Menyiapkan lembar rapor resmi TREX SKATE SCHOOL...
           </div>
         ) : errorMsg || !report ? (
           <div className="max-w-3xl mx-auto p-8 bg-white rounded-2xl border border-red-200 text-sm text-red-800 font-semibold">
@@ -114,9 +115,7 @@ export default function MonthlyReportDetailPage() {
             {/* Kop Rapor Klub */}
             <div className="bg-slate-900 text-white px-6 py-6 sm:px-8 flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b-4 border-lime-400">
               <div className="flex items-center gap-3.5">
-                <div className="w-12 h-12 rounded-xl bg-lime-400 text-slate-950 flex items-center justify-center font-black text-xl tracking-tighter shrink-0">
-                  TX
-                </div>
+                <BrandLogo size="md" />
                 <div>
                   <h1 className="text-xl sm:text-2xl font-black tracking-wide">
                     TREX SKATE SCHOOL
@@ -262,7 +261,7 @@ export default function MonthlyReportDetailPage() {
                 <div className="p-4 rounded-xl bg-slate-50 border border-slate-200 space-y-2 text-sm text-slate-800">
                   <p className="leading-relaxed">
                     {report.coachNotes ||
-                      "Murid menunjukkan semangat berlatih yang baik selama sesi rutin Sabtu."}
+                      "Murid menunjukkan semangat berlatih yang baik selama sesi rutin Minggu."}
                   </p>
                   {report.nextRecommendation && (
                     <p className="pt-2 border-t border-slate-200 text-xs sm:text-sm">
@@ -278,7 +277,7 @@ export default function MonthlyReportDetailPage() {
               {/* Pengesahan Rapor */}
               <div className="pt-4 border-t border-slate-200 flex items-end justify-between text-xs text-slate-500">
                 <div>
-                  <p>Dokumen Evaluasi Digital • Portal TREX Skate School</p>
+                  <p>Dokumen Evaluasi Digital • Portal TREX SKATE SCHOOL</p>
                   <p>Jadwal Latihan Rutin: Sabtu, 16.00 – 18.00 WIB</p>
                 </div>
                 <div className="text-right">
